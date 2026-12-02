@@ -1,18 +1,14 @@
 import React from 'react';
 import LandingNavbar from './LandingNavbar';
 import LandingHero from './LandingHero';
-import ImageSlider from './ImageSlider';
-import AppVideoDemo from './AppVideoDemo';
-import FeaturesOverview from './FeaturesOverview';
 import WorkflowSection from './WorkflowSection';
-import CurriculumExplorer from './CurriculumExplorer';
 import LandingFooter from './LandingFooter';
 import './LandingPage.css';
 
 /**
  * LandingPage Component
- * Main landing page for Pramana introducing the platform, showcasing key features,
- * sliding carousel, video/animated demo, curriculum explorer, and navigation to puzzles.
+ * Simple, kid-friendly landing page for Pramana (Classes 1–3)
+ * showcasing what is available in the frontend.
  */
 export default function LandingPage({
   onExplorePuzzles = () => {},
@@ -42,25 +38,10 @@ export default function LandingPage({
       {/* Hero Section */}
       <LandingHero onExplorePuzzles={onExplorePuzzles} />
 
-      {/* Sliding Image Showcase Carousel */}
-      <ImageSlider onSelectTopic={onSelectTopic} />
-
-      {/* Video & Interactive Demo Showcase */}
-      <AppVideoDemo onSelectTopic={onSelectTopic} />
-
-      {/* 6 Core Pedagogical Features */}
-      <FeaturesOverview />
-
       {/* Four-Stage Learner Workflow */}
       <WorkflowSection onExplorePuzzles={onExplorePuzzles} />
 
-      {/* Curriculum Topic Domain Explorer */}
-      <CurriculumExplorer
-        onSelectTopic={onSelectTopic}
-        onExplorePuzzles={onExplorePuzzles}
-      />
-
-      {/* Comprehensive Footer */}
+      {/* Footer */}
       <LandingFooter
         onExplorePuzzles={onExplorePuzzles}
         onSelectTopic={onSelectTopic}

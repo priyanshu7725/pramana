@@ -42543,6 +42543,7 @@ function App() {
   // Synchronize browser URL query parameters dynamically with the active mode and view state
   useEffect(() => {
     try {
+      if (stripBase(window.location.pathname) !== '/') return;
       const params = new URLSearchParams(window.location.search);
       const currentMode = params.get('mode');
       const currentParamView = params.get('view');
@@ -43015,6 +43016,30 @@ function App() {
       </div>
     );
   };
+
+  // ========== LEARN / TEST GATEWAY ==========
+  const [learningPhase, setLearningPhase] = useState(() => {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      return params.get('mode') === 'angles' ? 'select' : null;
+    } catch {
+      return null;
+    }
+  })
+  const [learnData, setLearnData] = useState(null)
+  const [revealedBlocks, setRevealedBlocks] = useState(1)
+  const [blockStartTime, setBlockStartTime] = useState(Date.now())
+  const [warningMessage, setWarningMessage] = useState(null)
+
+  useEffect(() => {
+    if (mode && learningPhase === 'learn') {
+      const topicName = getModeLabel(mode)
+      setLearnData(null)
+      getLearnContent(mode, topicName).then(data => {
+        setLearnData(data)
+      })
+    }
+  }, [mode, learningPhase])
 
   // ========== ROUTING: URL-BASED (STUDENT PAGES) ==========
   // Check if current URL matches a specific student page
@@ -45118,29 +45143,7 @@ function App() {
     );
   };
 
-  // ========== LEARN / TEST GATEWAY ==========
-  const [learningPhase, setLearningPhase] = useState(() => {
-  try {
-    const params = new URLSearchParams(window.location.search);
-    return params.get('mode') === 'angles' ? 'select' : null;
-  } catch {
-    return null;
-  }
-})
-  const [learnData, setLearnData] = useState(null)
-  const [revealedBlocks, setRevealedBlocks] = useState(1)
-  const [blockStartTime, setBlockStartTime] = useState(Date.now())
-  const [warningMessage, setWarningMessage] = useState(null)
 
-  useEffect(() => {
-    if (mode && learningPhase === 'learn') {
-      const topicName = getModeLabel(mode)
-      setLearnData(null)
-      getLearnContent(mode, topicName).then(data => {
-        setLearnData(data)
-      })
-    }
-  }, [mode, learningPhase])
 
 
   const getModeLabel = (key) => {

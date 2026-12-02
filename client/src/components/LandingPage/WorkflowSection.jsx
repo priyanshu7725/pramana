@@ -12,7 +12,7 @@ const STEPS = [
     step: '2',
     icon: <Compass size={32} color="#3b82f6" />,
     title: 'Pick Your Focus',
-    desc: 'Select from 90+ topic tiles, embark on the structured Guided Learning Journey, challenge friends in Battle Arena, or crack detective cases.',
+    desc: 'Choose from 24 Class 1–3 math puzzles, join your teacher’s classroom, or explore visual geometry and arithmetic labs.',
   },
   {
     step: '3',

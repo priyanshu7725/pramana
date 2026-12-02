@@ -27,7 +27,7 @@ export default function LandingFooter({
             </div>
 
             <p className="footer-brand-desc">
-              An intelligent, adaptive math learning platform pairing rigorous algorithmic question generation with real-time multiplayer duels, spatial manipulatives, and gamified error recovery.
+              A kid-friendly, adaptive math learning platform for Classes 1–3 with 24 interactive puzzles, instant hints, and classroom dashboards.
             </p>
 
             <div className="footer-motto-quote">
@@ -46,22 +46,7 @@ export default function LandingFooter({
               </li>
               <li>
                 <button type="button" className="footer-link-btn" onClick={onExplorePuzzles}>
-                  Browse All 90+ Puzzles
-                </button>
-              </li>
-              <li>
-                <button type="button" className="footer-link-btn" onClick={() => onSelectTopic('learning_journey')}>
-                  Guided Learning Journey
-                </button>
-              </li>
-              <li>
-                <button type="button" className="footer-link-btn" onClick={() => onSelectTopic('battle')}>
-                  Live Battle Arena
-                </button>
-              </li>
-              <li>
-                <button type="button" className="footer-link-btn" onClick={() => onSelectTopic('detective')}>
-                  Math Detective Agency
+                  Browse All 24 Puzzles
                 </button>
               </li>
             </ul>
@@ -69,7 +54,7 @@ export default function LandingFooter({
 
           {/* Domains Col */}
           <div>
-            <h4 className="footer-col-title">Curriculum</h4>
+            <h4 className="footer-col-title">Topics (Classes 1–3)</h4>
             <ul className="footer-links-list">
               <li>
                 <button type="button" className="footer-link-btn" onClick={() => onSelectTopic('addition')}>
@@ -82,67 +67,18 @@ export default function LandingFooter({
                 </button>
               </li>
               <li>
-                <button type="button" className="footer-link-btn" onClick={() => onSelectTopic('lineareq')}>
-                  Algebra & Functions
+                <button type="button" className="footer-link-btn" onClick={() => onSelectTopic('sequences')}>
+                  Patterns & Sequences
                 </button>
               </li>
               <li>
-                <button type="button" className="footer-link-btn" onClick={() => onSelectTopic('percent')}>
-                  Everyday Maths & Finance
+                <button type="button" className="footer-link-btn" onClick={() => onSelectTopic('profitloss')}>
+                  Everyday Maths
                 </button>
               </li>
               <li>
-                <button type="button" className="footer-link-btn" onClick={() => onSelectTopic('diff')}>
-                  Calculus & Advanced
-                </button>
-              </li>
-              <li>
-                <button type="button" className="footer-link-btn" onClick={() => onSelectTopic('sudoku')}>
-                  Logic Puzzles & Games
-                </button>
-              </li>
-            </ul>
-          </div>
-
-          {/* Community & Open Source Col */}
-          <div>
-            <h4 className="footer-col-title">Community</h4>
-            <ul className="footer-links-list">
-              <li>
-                <a
-                  href="#overview"
-                  className="footer-link-btn"
-                  onClick={scrollToTop}
-                >
-                  Open Source Core
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#contributors"
-                  className="footer-link-btn"
-                >
-                  Contributors
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#license"
-                  className="footer-link-btn"
-                >
-                  MIT Open Source License
-                </a>
-              </li>
-              <li>
-                <button
-                  type="button"
-                  className="footer-link-btn"
-                  onClick={() => {
-                    const el = document.getElementById('demo');
-                    if (el) el.scrollIntoView({ behavior: 'smooth' });
-                  }}
-                >
-                  Interactive Application Demo
+                <button type="button" className="footer-link-btn" onClick={() => onSelectTopic('comic-addition')}>
+                  Comic Addition
                 </button>
               </li>
             </ul>
@@ -152,15 +88,7 @@ export default function LandingFooter({
         {/* Bottom Bar */}
         <div className="footer-bottom-bar">
           <div>
-            © 2026 Pramana Platform. Built for curious learners everywhere.
-          </div>
-
-          <div className="footer-badges-strip">
-            <span className="footer-mini-badge">React 19</span>
-            <span className="footer-mini-badge">Vite 8</span>
-            <span className="footer-mini-badge">Socket.IO</span>
-            <span className="footer-mini-badge">Three.js</span>
-            <span className="footer-mini-badge">Framer Motion</span>
+            © 2026 Pramana Platform. Built for curious young learners.
           </div>
         </div>
       </div>

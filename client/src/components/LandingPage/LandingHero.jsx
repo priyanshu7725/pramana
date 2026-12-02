@@ -1,17 +1,12 @@
 import React from 'react';
-import { Sparkles, Play, Tv, ArrowRight, Swords, Award, AlertTriangle } from 'lucide-react';
+import { Sparkles, Play, ArrowRight, Puzzle, Award, BookOpen } from 'lucide-react';
 
 /**
  * LandingHero Component
- * Hero presentation introducing the Pramana platform with core value proposition,
- * quick action buttons, platform statistics, and animated mascot visual.
+ * Kid-friendly hero section for Classes 1–3 introducing Pramana's
+ * 24 interactive math puzzles, adaptive practice, and classrooms.
  */
 export default function LandingHero({ onExplorePuzzles = () => {} }) {
-  const scrollToDemo = () => {
-    const el = document.getElementById('demo');
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
-  };
-
   return (
     <section id="hero" className="landing-hero">
       <div className="landing-hero-grid">
@@ -19,15 +14,15 @@ export default function LandingHero({ onExplorePuzzles = () => {} }) {
         <div className="hero-content-col">
           <div className="hero-pill-badge">
             <Sparkles size={14} className="hero-pill-sparkle" />
-            <span>Intelligent, Adaptive Math & Reasoning Engine</span>
+            <span>Fun, Adaptive Math for Classes 1–3</span>
           </div>
 
           <h1 className="hero-heading">
-            Master Mathematics Through <span className="hero-highlight">Play & Logic</span>
+            Make Math Fun Through <span className="hero-highlight">Play & Practice</span>
           </h1>
 
           <p className="hero-description">
-            Rooted in deep first-principles thinking and logic, <strong>Pramana</strong> turns math practice into an infinite adventure. With <strong>93+ algorithmic puzzle types</strong>, real-time adaptive difficulty, multiplayer duels, and visual concept labs, every problem is generated on the fly—ensuring practice is never repetitive.
+            <strong>Pramana</strong> helps young learners build strong math foundations—from Addition and Multiplication to Fractions and Shapes. With <strong>24 interactive puzzle modules</strong>, fresh questions every time, and friendly hints, kids learn at their own pace without ever getting bored.
           </p>
 
           <div className="hero-cta-group">
@@ -40,34 +35,25 @@ export default function LandingHero({ onExplorePuzzles = () => {} }) {
               <span>Start Playing Now</span>
               <ArrowRight size={16} style={{ marginLeft: 6 }} />
             </button>
-
-            <button
-              type="button"
-              className="hero-btn-secondary"
-              onClick={scrollToDemo}
-            >
-              <Tv size={16} style={{ marginRight: 6 }} />
-              <span>Watch Live Demo</span>
-            </button>
           </div>
 
           {/* Stats Counters */}
           <div className="hero-stats-row">
             <div className="hero-stat-card">
-              <span className="hero-stat-number">93+</span>
-              <span className="hero-stat-label">Algorithmic Puzzles</span>
+              <span className="hero-stat-number">24</span>
+              <span className="hero-stat-label">Math Puzzles</span>
             </div>
             <div className="hero-stat-card">
-              <span className="hero-stat-number">69</span>
-              <span className="hero-stat-label">Curriculum Topics</span>
+              <span className="hero-stat-number">Classes 1–3</span>
+              <span className="hero-stat-label">Focused Topics</span>
             </div>
             <div className="hero-stat-card">
               <span className="hero-stat-number">0</span>
               <span className="hero-stat-label">Repetition (Dynamic)</span>
             </div>
             <div className="hero-stat-card">
-              <span className="hero-stat-number">4 Bands</span>
-              <span className="hero-stat-label">Real-Time Adaptivity</span>
+              <span className="hero-stat-number">100%</span>
+              <span className="hero-stat-label">Kid-Friendly</span>
             </div>
           </div>
         </div>
@@ -88,26 +74,26 @@ export default function LandingHero({ onExplorePuzzles = () => {} }) {
 
             {/* Minimalist Floating Feature Badges */}
             <div className="hero-floating-card hero-floating-card-1">
-              <span className="hero-floating-icon"><Swords size={20} color="#e05a4a" /></span>
+              <span className="hero-floating-icon"><Puzzle size={20} color="#e05a4a" /></span>
               <div>
-                <span className="hero-floating-text">Battle Arena</span>
-                <span className="hero-floating-sub">Live 1v1 duels</span>
+                <span className="hero-floating-text">24 Math Puzzles</span>
+                <span className="hero-floating-sub">Basic to advanced</span>
               </div>
             </div>
 
             <div className="hero-floating-card hero-floating-card-2">
               <span className="hero-floating-icon"><Award size={20} color="#e8864a" /></span>
               <div>
-                <span className="hero-floating-text">Gold Mastery</span>
-                <span className="hero-floating-sub">Topic achievements</span>
+                <span className="hero-floating-text">Mastery Badges</span>
+                <span className="hero-floating-sub">Earn Bronze, Silver & Gold</span>
               </div>
             </div>
 
             <div className="hero-floating-card hero-floating-card-3">
-              <span className="hero-floating-icon"><AlertTriangle size={20} color="#8b5cf6" /></span>
+              <span className="hero-floating-icon"><BookOpen size={20} color="#8b5cf6" /></span>
               <div>
-                <span className="hero-floating-text">Misconceptions</span>
-                <span className="hero-floating-sub">Guided solver cures</span>
+                <span className="hero-floating-text">Classrooms</span>
+                <span className="hero-floating-sub">Teacher & student dashboards</span>
               </div>
             </div>
           </div>
